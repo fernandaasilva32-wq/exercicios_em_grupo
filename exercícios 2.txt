@@ -1,0 +1,34 @@
+programa
+{
+	funcao inicio ()
+	{
+		   
+        cadeia frase
+        cadeia fraseMinuscula
+        inteiro qtdVogais = 0
+        inteiro qtdConsoante = 0
+
+        escreva("Digite uma frase: ")
+        leia(frase)
+
+       fraseMinuscula = txt.caixa_baixa(frase)
+
+        para(inteiro i=0; i < txt.numero_caracteres(frase); i++)
+        {
+		caracter letraObtida = txt.obter_caracter(fraseMinuscula, i)
+            
+            se(letraObtida == 'a' ou  letraObtida == 'e' ou letraObtida == 'i' ou letraObtida == 'o' ou letraObtida == 'u')
+            {
+            	qtdVogais += 1
+            }
+            senao se(letraObtida != ' ')
+            {
+              qtdConsoante += 1
+            }
+        }
+
+           escreva("O numero de Vogais na frase: ", frase, " é: ", qtdVogais)
+           escreva("\nO numero de Consoantes é: ", qtdConsoante)
+    }
+		
+	}

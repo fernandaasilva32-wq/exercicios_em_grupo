@@ -1,0 +1,42 @@
+programa
+{
+	
+inclua biblioteca Texto
+	funcao inteiro calcularTamanho(cadeia texto)
+	{
+	    inteiro i = 0
+	    enquanto (i < Texto.numero_caracteres(texto))
+	    {
+	        i = i + 1
+	    }
+	    retorne i
+	}
+
+
+    funcao inicio()
+    {
+        cadeia texto, invertida
+        inteiro i
+
+        escreva("Digite uma cadeia de caracteres: ")
+        leia(texto)
+
+        invertida = ""
+
+        
+        para (i = calcularTamanho(texto) - 1; i >= 0; i--)
+        {
+            invertida = invertida + Texto.obter_caracter(texto, i)
+        }
+
+        
+        se (texto == invertida)
+        {
+            escreva("é um palíndromo!")
+        }
+        senao
+        {
+            escreva("nao é um palíndromo!")
+		
+	}
+}
